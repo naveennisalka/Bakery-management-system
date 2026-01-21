@@ -1,0 +1,30 @@
+{
+  "name": "bakery-management-system",
+  "version": "1.0.0",
+  "description": "bakery management System",
+  "homepage": "https://github.com/naveennisalka/Bakery-management-system#readme",
+  "bugs": {
+    "url": "https://github.com/naveennisalka/Bakery-management-system/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/naveennisalka/Bakery-management-system.git"
+  },
+  "license": "ISC",
+  "author": "Naveen",
+  "type": "module",
+  "main": "backend/src/index.js",
+  "scripts": {
+    "start": "node backend/src/index.js",
+    "dev": "nodemon backend/src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "env": "^0.0.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.1.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
